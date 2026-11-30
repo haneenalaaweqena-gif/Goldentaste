@@ -1,0 +1,256 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* General Section Styling */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+       
+}
+
+.bg-light {
+    background-color: #dcc388; /* Light Golden Cream */
+}
+
+h2 {
+    font-size: 32px;
+    color: #b8860b; /* Dark Golden */
+    margin-bottom: 30px;
+}
+
+/* Placeholder Box for Images (So you can see where to put your images) */
+.image-placeholder {
+    width: 100%;
+    height: 180px;
+    background-color: #39362c;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #666;
+    font-weight: bold;
+    margin-bottom: 15px;
+    overflow: hidden;
+    position: relative;
+}
+
+.image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 1. HOME SECTION */
+.home-section {
+    background-color: #2c1e16; /* Dark Chocolate Brown */
+    color: white;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #1f150f;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffd700; /* Gold */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #ffd700;
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.main-title {
+    font-size: 65px; /* Large Font for Restaurant Name */
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #d4af37;
+    color: #1f150f;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #ffd700;
+}
+
+/* 2. ABOUT SECTION */
+.about-container {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    text-align: left;
+}
+
+
+
+.about-text {
+    flex: 1;
+}
+
+.about-container .image-placeholder {
+    flex: 1;
+    height: 250px;
+}
+
+/* 3. MENU SECTION (9 Cards Grid) */
+.menu-grid {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns x 3 rows = 9 cards */
+    gap: 20px;
+}
+
+.card {
+    background: rgb(234, 229, 216);
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.price {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #b8860b;
+    font-size: 18px;
+}
+
+/* 4. OFFERS SECTION (Slider) */
+.slider-container {
+    max-width: 700px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.offer-box {
+    background-color: #fff8e7;
+    border: 2px solid #d4af37;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.slider-btn {
+    background-color: #2c1e16;
+    color: #ffd700;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* 5. GALLERY SECTION (12 Images Grid) */
+.gallery-grid {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns x 3 rows = 12 images */
+    gap: 15px;
+}
+
+/* 6. WHY US SECTION (5 Images) */
+.why-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 columns for 5 items */
+    gap: 15px;
+}
+
+.why-card {
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.small-img {
+    height: 120px;
+}
+
+/* 7. CONTACT SECTION */
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Footer */
+footer {
+    background-color: #1f150f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
